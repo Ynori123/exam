@@ -1,0 +1,24 @@
+root [0] 
+Processing exam.cpp...
+XS jump: E = 850000 eV, old = 0 barn, new = 2.9777 barn; keep new value.
+XS jump: E = 850000 eV, old = 0.00526 barn, new = 2.97 barn; keep new value.
+XS jump: E = 900000 eV, old = 0.240561 barn, new = 5.84046 barn; keep new value.
+XS jump: E = 900000 eV, old = 5.84046 barn, new = 4.9508 barn; keep new value.
+XS jump: E = 900000 eV, old = 0.2606 barn, new = 5.3335 barn; keep new value.
+XS jump: E = 900000 eV, old = 5.3335 barn, new = 4.70863 barn; keep new value.
+1000000times simulations
+ Method        Energy(MeV)    Possibility    Sigma
+-------------------------------------------------------------
+ Direct              1       0.1810210  0.000385036
+ Direct              2       0.0934760  0.000291098
+ Direct              3       0.0443020  0.000205765
+ Direct              5       0.0312180  0.000173906
+ Direct             10       0.0451440  0.000207620
+ Direct             15       0.0533370  0.000224705
+-------------------------------------------------------------
+ SE                  1       0.1817590  0.000263854
+ SE                  2       0.0932358  0.000128717
+ SE                  3       0.0441378  7.83685e-05
+ SE                  5       0.0314744  5.90143e-05
+ SE                 10       0.0452971  6.07919e-05
+ SE                 15       0.0532122  7.08019e-05
